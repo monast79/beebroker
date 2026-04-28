@@ -1,12 +1,9 @@
 package ru.crimea.beelife.broker.dto;
 
-import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-
-import java.sql.Date;
 
 @EqualsAndHashCode(callSuper = true)
 @Data

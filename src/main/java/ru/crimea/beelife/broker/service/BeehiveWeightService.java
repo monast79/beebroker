@@ -41,7 +41,7 @@ public class BeehiveWeightService {
         return kafkaTemplate.send(topicBeehiveWeights, json);
     }
 
-    @KafkaListener(topics = "beehiveweights", groupId = "beehiveGroup")
+    @KafkaListener(topics = "${ru.crimea.beelife.topic.beehive.weights}", groupId = "${ru.crimea.beelife.beehive.weight.group.id}")
     public void consumeBeehiveWeight(ConsumerRecord<String, String> record) throws JsonProcessingException {
         String json = record.value();
         ObjectMapper mapper = new ObjectMapper();
